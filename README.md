@@ -1,1 +1,1 @@
-Uma bela imagem do tropicália
+Uma bela imagem tropicália
